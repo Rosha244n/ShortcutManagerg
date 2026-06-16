@@ -1,0 +1,2 @@
+# ShortcutManagerg
+Shortcut Manager
